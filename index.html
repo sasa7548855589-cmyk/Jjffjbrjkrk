@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>بطاقة موني الرقمية</title>
+    <style>
+        /* إعدادات الخلفية وجعل العناصر في منتصف الشاشة تماماً */
+        body {
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            background: linear-gradient(135deg, #111827 0%, #030712 100%);
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        /* حاوية البطاقة الشخصية */
+        .profile-card {
+            text-align: center;
+            background: rgba(255, 255, 255, 0.03);
+            padding: 50px 40px;
+            border-radius: 24px;
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            backdrop-filter: blur(10px);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+            max-width: 400px;
+            width: 100%;
+        }
+
+        /* تنسيق اسم (موني) عريض جداً وضخم */
+        .main-name {
+            font-size: 4rem; /* حجم ضخم */
+            font-weight: 950; /* أقصى درجة عريضة للخط برمجياً */
+            color: #ffffff;
+            margin-bottom: 25px;
+            text-shadow: 0 0 20px rgba(255, 255, 255, 0.3);
+            letter-spacing: -2px;
+        }
+
+        /* تنسيق رقم الهاتف عريض وفي المنتصف تماماً */
+        .phone-number {
+            font-size: 1.6rem;
+            font-weight: 800; /* خط عريض جداً */
+            color: #00ffd5; /* لون نيون مميز */
+            direction: ltr; /* لضمان ظهور علامة البلس والأرقام بشكل صحيح وموزون */
+            display: inline-block;
+            padding: 12px 24px;
+            background: rgba(0, 255, 213, 0.06);
+            border-radius: 50px;
+            border: 1px solid rgba(0, 255, 213, 0.2);
+            box-shadow: 0 4px 15px rgba(0, 255, 213, 0.1);
+        }
+    </style>
+</head>
+<body>
+
+    <!-- البطاقة الشخصية الرقمية -->
+    <div class="profile-card">
+        
+        <!-- الاسم عريض جداً -->
+        <div class="main-name">موني</div>
+        
+        <!-- رقم الهاتف عريض وفي المنتصف -->
+        <div class="phone-number">+20 10 67409636</div>
+        
+    </div>
+
+</body>
+</html>
